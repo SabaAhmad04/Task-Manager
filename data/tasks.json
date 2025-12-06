@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Learn Git",
+      "description": "Read a Git tutorial and practice branches",
+      "status": "pending",
+      "priority": "medium",
+      "createdAt": "2025-12-06T00:00:00.000Z"
+    }
+  ]
+}
